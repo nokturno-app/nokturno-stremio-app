@@ -2,6 +2,12 @@
 
 Přehled vydání aplikace. Stažení na stránce [vydání](https://github.com/nokturno-app/nokturno-stremio-app/releases), návod v [nápovědě](https://nokturno-app.github.io/nokturno-napoveda/cs/stremio-aplikace).
 
+## 12.10.0 – místní složka jako úložiště (2026-11-26)
+
+- Vlastní úložiště může být i místní složka, třeba /media – hodí se, když aplikace běží v Dockeru.
+- Po probuzení počítače z uspání už aplikace nehlásí falešný pád.
+- Srozumitelnější popis řazení vlastních katalogů.
+
 ## 12.7.0 – katalog filmů a seriálů z vlastního úložiště (2026-11-19)
 
 - Kdo má nastavené vlastní úložiště, najde ve Stremiu nový katalog Vlastní úložiště – filmy a seriály, které v úložišti leží, bez hledání.
