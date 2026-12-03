@@ -2,6 +2,12 @@
 
 Přehled vydání aplikace. Stažení na stránce [vydání](https://github.com/nokturno-app/nokturno-stremio-app/releases), návod v [nápovědě](https://nokturno-app.github.io/nokturno-napoveda/cs/stremio-aplikace).
 
+## 12.11.0 – vyloučení žánrů ve vlastních katalozích (2026-12-03)
+
+- Ve vlastních katalozích můžeš vyloučit žánry, třeba komedie bez animovaných.
+- Aplikace pro Android otevře nastavení přímo v sobě, ne v prohlížeči.
+- Drobné opravy.
+
 ## 12.10.0 – místní složka jako úložiště (2026-11-26)
 
 - Vlastní úložiště může být i místní složka, třeba /media – hodí se, když aplikace běží v Dockeru.
