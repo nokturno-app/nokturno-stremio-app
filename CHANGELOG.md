@@ -2,6 +2,14 @@
 
 Přehled vydání aplikace. Stažení na stránce [vydání](https://github.com/nokturno-app/nokturno-stremio-app/releases), návod v [nápovědě](https://nokturno-app.github.io/nokturno-napoveda/cs/stremio-aplikace).
 
+## 12.12.2 – služby ve vlastních katalozích (2026-12-10)
+
+- Ve vlastních katalozích můžeš vybrat služby, třeba jen tituly z Netflixu nebo HBO Max.
+- Ve vlastních katalozích můžeš vyloučit až 20 žánrů.
+- Aplikace už nehlásí falešné chyby hned po startu ani po probuzení počítače.
+- Seriály, které mají na TMDB jednu dlouhou sérii, se dělí do sérií jako u zdroje, takže se najdou všechny díly.
+- Drobné opravy.
+
 ## 12.11.0 – vyloučení žánrů ve vlastních katalozích (2026-12-03)
 
 - Ve vlastních katalozích můžeš vyloučit žánry, třeba komedie bez animovaných.
