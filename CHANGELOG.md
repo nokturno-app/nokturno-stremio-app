@@ -2,6 +2,13 @@
 
 Přehled vydání aplikace. Stažení na stránce [vydání](https://github.com/nokturno-app/nokturno-stremio-app/releases), návod v [nápovědě](https://nokturno-app.github.io/nokturno-napoveda/cs/stremio-aplikace).
 
+## 12.13.1 – poslední přidané z vlastního úložiště (2026-12-17)
+
+- S vlastním úložištěm přibyl katalog Vlastní úložiště – poslední přidané, nejnovější soubory jsou první.
+- Ve vlastních katalozích seriálů můžeš zadat, od kterého roku mají mít nové díly. Najde to i seriály, které začaly dřív.
+- Aplikace pro Android už nehlásí falešné pády, když ji systém na pozadí uspí.
+- Drobné opravy.
+
 ## 12.12.2 – služby ve vlastních katalozích (2026-12-10)
 
 - Ve vlastních katalozích můžeš vybrat služby, třeba jen tituly z Netflixu nebo HBO Max.
