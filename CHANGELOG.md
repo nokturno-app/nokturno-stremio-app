@@ -2,6 +2,13 @@
 
 Přehled vydání aplikace. Stažení na stránce [vydání](https://github.com/nokturno-app/nokturno-stremio-app/releases), návod v [nápovědě](https://nokturno-app.github.io/nokturno-napoveda/cs/stremio-aplikace).
 
+## 12.14.2 – filmy, které dnes běží v televizi (2026-12-24)
+
+- Nový katalog Dnes v TV ukazuje filmy, které dnes běží v televizi, i s názvem stanice. Zapneš ho v nastavení doplňku v kartě Katalogy, pak doplněk ve Stremiu odinstaluj a přidej znovu.
+- U seriálů s jednoslovným názvem se už nenabízejí díly jiného seriálu s podobným názvem.
+- Soubory MP4, které se kvůli svému uložení můžou sekat i na rychlém připojení, jsou v seznamu až na konci.
+- Přihlášení k WebShare je šetrnější.
+
 ## 12.13.1 – poslední přidané z vlastního úložiště (2026-12-17)
 
 - S vlastním úložištěm přibyl katalog Vlastní úložiště – poslední přidané, nejnovější soubory jsou první.
