@@ -2,6 +2,10 @@
 
 Přehled vydání aplikace. Stažení na stránce [vydání](https://github.com/nokturno-app/nokturno-stremio-app/releases), návod v [nápovědě](https://nokturno-app.github.io/nokturno-napoveda/cs/stremio-aplikace).
 
+## 12.15.0 – stanice a čas v katalogu Dnes v TV (2027-01-01)
+
+- Katalog Dnes v TV ukazuje stanici a čas začátku v náhledu filmu vedle roku vydání a na prvním řádku popisu.
+
 ## 12.14.2 – filmy, které dnes běží v televizi (2026-12-24)
 
 - Nový katalog Dnes v TV ukazuje filmy, které dnes běží v televizi, i s názvem stanice. Zapneš ho v nastavení doplňku v kartě Katalogy, pak doplněk ve Stremiu odinstaluj a přidej znovu.
